@@ -19,7 +19,7 @@
   {
     "id": 8,
     "slug": "VinePalmaFlow-26-08-25",
-    "title": "VinePalmaFlow 本地项目管理",
+    "title": "VineFlow 本地项目管理",
     "date": "2026-08-25",
     "tags": [
       "Tauri",
@@ -37,7 +37,7 @@
   {
     "id": 6,
     "slug": "VinePalmaUninstaller-26-08-10",
-    "title": "VinePalmaUninstaller软件开发",
+    "title": "VineUninstaller软件开发",
     "date": "2026-08-10",
     "tags": [
       "软件开发",
@@ -54,7 +54,7 @@
   {
     "id": 4,
     "slug": "VinePalma-Player-26-08-07",
-    "title": "VinePalma Player本地播放器",
+    "title": "VinePlayer本地播放器",
     "date": "2026-08-07",
     "tags": [
       "Linux",
@@ -66,12 +66,12 @@
     "status": "🚧 迭代中",
     "statusClass": "status-progress",
     "year": "2026",
-    "desc": "VinePalma Player播放器设置，一个值得选择的本地播放器"
+    "desc": "VinePlayer播放器设置，一个值得选择的本地播放器"
   },
   {
     "id": 5,
     "slug": "VinePalmaToolbox-26-08-05",
-    "title": "VinePalmaToolbox软件开发",
+    "title": "VineToolbox软件开发",
     "date": "2026-08-05",
     "tags": [
       "Tauri",
@@ -83,6 +83,6 @@
     "status": "🚧 迭代中",
     "statusClass": "status-progress",
     "year": "2026",
-    "desc": "VinePalmaToolbox，一个值得你选择的工具箱"
+    "desc": "VineToolbox，一个值得你选择的工具箱"
   }
 ]

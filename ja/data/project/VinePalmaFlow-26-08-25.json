@@ -1,7 +1,7 @@
 {
   "id": 8,
   "slug": "VinePalmaFlow-26-08-25",
-  "title": "VinePalmaFlow 本地项目管理",
+  "title": "VineFlow 本地项目管理",
   "date": "2026-08-25",
   "tags": ["Tauri", "Rust", "项目管理", "局域网同步"],
   "hero": "../../Resources/images/projects/hero/vinepalma-flow.jpg",

@@ -103,7 +103,7 @@
   {
     "kind": "projects",
     "kindLabel": "项目",
-    "title": "VinePalmaFlow 本地项目管理",
+    "title": "VineFlow 本地项目管理",
     "slug": "VinePalmaFlow-26-08-25",
     "date": "2026-08-25",
     "tags": [
@@ -120,7 +120,7 @@
   {
     "kind": "projects",
     "kindLabel": "项目",
-    "title": "VinePalmaUninstaller软件开发",
+    "title": "VineUninstaller软件开发",
     "slug": "VinePalmaUninstaller-26-08-10",
     "date": "2026-08-10",
     "tags": [
@@ -136,7 +136,7 @@
   {
     "kind": "projects",
     "kindLabel": "项目",
-    "title": "VinePalma Player本地播放器",
+    "title": "VinePlayer本地播放器",
     "slug": "VinePalma-Player-26-08-07",
     "date": "2026-08-07",
     "tags": [
@@ -144,7 +144,7 @@
       "Tauri",
       "播放器"
     ],
-    "desc": "VinePalma Player播放器设置，一个值得选择的本地播放器",
+    "desc": "VinePlayer播放器设置，一个值得选择的本地播放器",
     "icon": "🚀",
     "cover": "../../Resources/images/projects/thumbnails/vinepalma-player.jpg",
     "url": "SpecialPages/Project/VinePalma-Player-26-08-07.html"
@@ -152,7 +152,7 @@
   {
     "kind": "projects",
     "kindLabel": "项目",
-    "title": "VinePalmaToolbox软件开发",
+    "title": "VineToolbox软件开发",
     "slug": "VinePalmaToolbox-26-08-05",
     "date": "2026-08-05",
     "tags": [
@@ -160,7 +160,7 @@
       "软件开发",
       "Linux"
     ],
-    "desc": "VinePalmaToolbox，一个值得你选择的工具箱",
+    "desc": "VineToolbox，一个值得你选择的工具箱",
     "icon": "🚀",
     "cover": "../../Resources/images/projects/thumbnails/vinepalma-toolbox.jpg",
     "url": "SpecialPages/Project/VinePalmaToolbox-26-08-05.html"
