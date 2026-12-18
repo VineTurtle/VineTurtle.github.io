@@ -2,7 +2,7 @@
 
 🍇 **葡叶酱 · VineTurtle Studio**
 
-# VineTurtleStudio
+# 藤栖龟舍 · VineTurtle Studio
 
 以森林自然美学为核心的创意工作室网站
 
@@ -12,9 +12,7 @@
 
 ---
 
-# 藤栖龟舍 · VineTurtle Studio
-
-以森林自然美学为核心的创意工作室网站。纯静态站点，无框架，内容以文件形式存放在 `data/` 目录中。
+纯静态站点，无框架，内容以文件形式存放在 `data/` 目录中。
 
 ## 目录结构
 
